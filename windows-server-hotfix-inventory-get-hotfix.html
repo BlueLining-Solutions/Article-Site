@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blue Lining Solutions | Windows Server troubleshooting</title>
+  <meta name="description" content="Practical Windows Server, Active Directory, DNS and event-log troubleshooting articles for administrators and IT support teams.">
+  <link rel="canonical" href="https://github.io">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" style="padding: 0; margin: 0; width: 100%;">
+    <a href="index.html" aria-label="Blue Lining Solutions home" style="display: block; width: 100%; line-height: 0;">
+      <img class="logo" src="ITSupport-HighRes.png" alt="Blue Lining Solutions - Built to work with, the advantage beneath the surface." style="display: block; width: 100%; height: auto; max-width: 100%; margin: 0; padding: 0; border: none; border-radius: 0;">
+    </a>
+  </header><main><p class="breadcrumb"><a href="index.html">Home</a> / Patching</p><article class="article"><p class="kicker">Patching</p><h1>Review installed Windows Server hotfixes with Get-HotFix</h1><p class="lead">Review the reported hotfix timeline, then confirm that it is not being mistaken for a complete update inventory.</p><h2>Why this check matters</h2><p>Patch evidence is easier to discuss when the technician can point to a dated list rather than an unverified assumption about update state.</p><h2>Command</h2><pre><code>Get-HotFix | Sort-Object -Property InstalledOn</code></pre><h2>What the result can tell you</h2><p>The returned objects commonly include Source, Description, HotFixID, InstalledBy and InstalledOn. Sorting by InstalledOn helps review the reported installation timeline.</p><h2>Before you run it</h2><div class="callout"><p><strong>Prerequisites:</strong> Run on the Windows Server being reviewed. The cmdlet is Windows-only. Remote inventory uses -ComputerName and may require credentials with access to the target.</p></div><div class="callout warning"><p><strong>Test yourself:</strong> Microsoft documents that the underlying Win32_QuickFixEngineering class does not return all updates, including updates supplied by Windows Installer or the Windows Update site. Compare this output with the organisation’s patch records before making a compliance or remediation decision.</p></div><h2>Microsoft Learn source</h2><p class="source"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-hotfix?view=powershell-7.6">Get-HotFix (Microsoft.PowerShell.Management)</a> — verify the supported syntax and parameters in the official documentation before operational use.</p><div class="cta"><h2>Want a structured first pass?</h2><p>The free Windows Server Rapid Risk Scan provides a 10-command first-pass checklist and automated scoring output for review.</p><a class="button" href="https://bluelinings.gumroad.com/l/muukur">Get the free Windows Server Rapid Risk Scan</a></div></article></main><footer class="site-footer"><div class="footer-inner"><strong>Blue Lining Solutions</strong><br><span class="small">Practical IT troubleshooting resources for Windows Server and infrastructure teams. Commands and examples are provided for review; test them in your own approved environment.</span></div></footer></body></html>
