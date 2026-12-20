@@ -1,14 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/windows-server-system-inventory-uptime-get-computerinfo.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/windows-services-get-service-001.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/winserver-get-winevent-critical-error.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/windows-server-hotfix-inventory-get-hotfix.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/dns-resolution-resolve-dnsname.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/ad-dns-dcdiag-001.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/ad-replsummary-001.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/ad-replication-failure-001.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/windows-server-review-get-smbsession.html</loc></url>
-  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/windows-server-test-tcp-endpoint-test-netconnection.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/online-account-breach-check.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/windows-server-system-inventory-uptime-get-computerinfo.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/windows-services-get-service-001.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/winserver-get-winevent-critical-error.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/windows-server-hotfix-inventory-get-hotfix.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/dns-resolution-resolve-dnsname.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/ad-dns-dcdiag-001.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/ad-replsummary-001.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/ad-replication-failure-001.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/windows-server-review-get-smbsession.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/windows-server-test-tcp-endpoint-test-netconnection.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/account-breached-how-to-lock-down.html</loc></url>
+  <url><loc>https://bluelining-solutions.github.io/Article-Site/recover-a-locked-down-account.html</loc></url>
 </urlset>

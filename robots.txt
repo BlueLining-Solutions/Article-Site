@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace this placeholder after publishing:
-Sitemap: https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/sitemap.xml
+Sitemap: https://bluelining-solutions.github.io/Article-Site/sitemap.xml
